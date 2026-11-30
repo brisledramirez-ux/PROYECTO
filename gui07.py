@@ -5,7 +5,7 @@ ventana = tk.Tk()
 ventana. title("Pestañas y selección")
 notas = ttk.Notebook(ventana) # Administrador de pestanas
 notas.pack(fill="both", expand=True, padx=12, pady=12)
-pagina1 = ttk. Frame(notas, padding=14)
+pagina1 = ttk. Frame(notas, padding=14) 
 pagina2 = ttk.Frame(notas, padding=14)
 notas.add(pagina1, text="Registro") # Agregar primera pestana
 notas.add(pagina2, text="Ayuda") # Agregar segunda pestaña
